@@ -98,6 +98,6 @@ public class IncomeService {
     }
 
     private IncomeResponseDTO toResponseDTO(Income income) {
-        return new IncomeResponseDTO(income.getAmount(), income.getStartDate(), income.getEndDate());
+        return new IncomeResponseDTO(income.getId(), income.getAmount(), income.getStartDate(), income.getEndDate());
     }
 }
