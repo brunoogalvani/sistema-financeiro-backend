@@ -82,4 +82,9 @@ public class UserController {
                 new ApiResponse<>(true, "User deleted successfully", null)
         );
     }
+
+    @GetMapping("/health")
+    public ResponseEntity<String> health() {
+        return ResponseEntity.ok("API funcionando!");
+    }
 }
