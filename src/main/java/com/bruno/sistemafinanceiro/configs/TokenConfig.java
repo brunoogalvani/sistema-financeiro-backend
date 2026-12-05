@@ -28,7 +28,7 @@ public class TokenConfig {
                 .withClaim("name", user.getName())
                 .withClaim("role", user.getRole().toString())
                 .withSubject(user.getUsername())
-                .withExpiresAt(Instant.now().plusSeconds(86400))
+                .withExpiresAt(Instant.now().plusSeconds(604800))
                 .withIssuedAt(Instant.now())
                 .sign(algorithm);
     }
